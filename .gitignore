@@ -1,0 +1,17 @@
+// ...existing code...
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+```// filepath: d:\self-relation\.gitignore
+// ...existing code...
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
